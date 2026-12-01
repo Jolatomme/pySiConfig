@@ -48,7 +48,7 @@ sont déjà présents, aucune commande d'installation n'est nécessaire. Sinon,
 installer les dépendances :
 
 ```bash
-git clone https://github.com/<votre-compte>/pysiconfig.git
+git clone https://github.com/Jolatomme/pySiConfig.git
 cd pysiconfig
 python3 -m venv .venv
 source .venv/bin/activate        # Windows : .venv\Scripts\activate
