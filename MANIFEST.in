@@ -1,0 +1,7 @@
+include README.md
+include LISEZ-MOI.md
+include LICENSE
+include requirements.txt
+include pySiConfig.py
+recursive-include docs *.png
+recursive-include tests *.py
